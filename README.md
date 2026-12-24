@@ -282,6 +282,8 @@ export function RouteError() {
 }
 ```
 
+See the [React Router guide](docs/react-router.md) for a full `createBrowserRouter` example, options and which errors reload.
+
 The adapter adds no runtime dependencies.
 
 ### TanStack Router
